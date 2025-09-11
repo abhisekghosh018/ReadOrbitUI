@@ -1,1 +1,19 @@
-/* You can add global styles to this file, and also import other style files */
+:root {
+  --bg-color: #f8f9fa;
+  --header-bg: #ffffff;
+  --sidebar-bg: #ffffff;
+  --content-bg: #f8f9fa;
+  --text-color: #212529;
+
+  --border-color: #eef2f7; /* light gray, visible in light mode */
+}
+
+.dark-mode {
+  --bg-color: #121212;
+  --header-bg: #1e1e1e;
+  --sidebar-bg: #1e1e1e;
+  --content-bg: #181818;
+  --text-color: #f1f1f1;
+
+  --border-color: #2a2a2a; /* subtle border in dark mode */
+}

@@ -1,0 +1,14 @@
+<div class="container mt-4">
+ <div class="row">
+  <div class="col-12 col-sm-6 col-md-4 col-lg-3" *ngFor="let author of authors">
+   <div class="card mb-4 shadow-sm">
+    <!-- <img [src]="author || 'https://via.placeholder.com/300x200'" class="card-img-top" alt="{{ author.name }}"> -->
+    <div class="card-body">
+     <h5 class="card-title">{{ author.name }}</h5>
+     <p class="card-text text-muted">{{ author.country }}</p>
+     <a href="#" class="btn btn-primary btn-sm">View More</a>
+    </div>
+   </div>
+  </div>
+ </div>
+</div>

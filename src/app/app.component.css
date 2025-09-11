@@ -1,0 +1,57 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+/* Header */
+app-header {
+  flex: 0 0 60px;
+  border-bottom: 1px solid var(--border-color);
+  background: var(--header-bg);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1rem;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  z-index: 10;
+}
+
+/* Main Layout */
+.main-layout {
+  flex: 1;
+  display: flex;
+  overflow: hidden;
+}
+
+/* Left Sidebar */
+app-left-panel {
+  width: 220px;
+  border-right: 1px solid var(--border-color);
+  background: var(--sidebar-bg);
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+/* Main Content */
+.content-area {
+  flex: 1;
+  padding: 1.5rem;
+  overflow-y: auto;
+  background: var(--content-bg);
+
+  /* 🔹 Add visible borders on both sides */
+  border-left: 1px solid var(--border-color);
+  border-right: 1px solid var(--border-color);
+}
+
+/* Right Sidebar */
+app-right-panel {
+  width: 260px;
+  border-left: 1px solid var(--border-color);
+  background: var(--sidebar-bg);
+  padding: 1rem;
+  overflow-y: auto;
+}

@@ -1,3 +1,10 @@
 import { Routes } from '@angular/router';
+import { AuthorComponent } from './features/author/components/author/author.component';
+import { BookComponent } from './features/book/components/book/book.component';
 
-export const routes: Routes = [];
+export const routes: Routes = [
+
+ { path: '', redirectTo: '/books', pathMatch: 'full' },
+ { path: 'authors', component: AuthorComponent },
+ { path: 'books', component: BookComponent }
+];

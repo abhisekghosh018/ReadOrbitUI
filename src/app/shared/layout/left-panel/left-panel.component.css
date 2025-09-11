@@ -1,0 +1,14 @@
+.nav-link {
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-weight: 500;
+  color: var(--text-color);
+  transition: background 0.2s;
+}
+.nav-link:hover {
+  background: rgba(0, 123, 255, 0.1);
+}
+.nav-link.active {
+  background: #007bff;
+  color: #fff !important;
+}
