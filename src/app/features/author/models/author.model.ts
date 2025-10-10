@@ -5,5 +5,6 @@ export interface author {
  name: string
  country: string
  dob: string
+ imageUrl: string
 
 }

@@ -1,1 +1,45 @@
-<p>book works!</p>
+<div class="container mt-4">
+
+ <div class="row">
+
+  <div class="mb-4">
+   <div class="input-group">
+    <!-- Radio buttons -->
+    <div class="form-check mx-2">
+     <input class="form-check-input" type="radio" name="searchBy" id="searchByTitle" value="title" checked>
+     <label class="form-check-label" for="searchByTitle">
+      Title
+     </label>
+    </div>
+    <div class="form-check mx-2">
+     <input class="form-check-input" type="radio" name="searchBy" id="searchByAuthor" value="author">
+     <label class="form-check-label" for="searchByAuthor">
+      Author
+     </label>
+    </div>
+
+    <!-- Search box -->
+    <input type="text" class="form-control" placeholder="Search by Title or Author">
+    <button class="btn btn-primary" type="button">Search</button>
+   </div>
+  </div>
+
+
+
+
+  <div class="col-12 col-sm-6 col-md-4 col-lg-3" *ngFor="let booksObject of books">
+   <div class="card mb-4 shadow-sm">
+    <img
+     [src]="booksObject.imageUrl || 'https://thumbs.dreamstime.com/b/creative-vector-illustration-default-avatar-profile-placeholder-isolated-background-art-design-grey-photo-blank-template-mo-118823351.jpg?w=768' "
+     class="card-img-top" alt="{{ booksObject.title }}" width="300px;" height="225px">
+    <div class="card-body">
+     <h5 class="card-title">{{ booksObject.title }}</h5>
+     <p class="card-text text-muted">Author : {{ booksObject.author }}</p>
+     <p class="card-text text-muted">Published Year : {{ booksObject.publishedYear }}</p>
+     <p class="card-text text-muted">{{ booksObject.genre }}</p>
+     <a href="#" class="btn btn-primary btn-sm">View More</a>
+    </div>
+   </div>
+  </div>
+ </div>
+</div>

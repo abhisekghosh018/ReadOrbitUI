@@ -8,7 +8,7 @@ import { AuthorComponent } from "./features/author/components/author/author.comp
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, HeaderComponent, LeftPanelComponent, RightPanelComponent, AuthorComponent],
+  imports: [RouterOutlet, HeaderComponent, LeftPanelComponent, RightPanelComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })

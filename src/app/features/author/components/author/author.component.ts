@@ -27,6 +27,7 @@ export class AuthorComponent implements OnInit {
       next: (data: author[]) => {
         this.authors = data;
         this.loading = false;
+        console.log(this.authors)
       },
       error: (err) => {
         console.log('API Error:', err)
