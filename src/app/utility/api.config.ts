@@ -6,6 +6,8 @@ export const API_ENDPOINTS = {
 
  getAuthors: `${BASE_URL}/Author/getAuthors`,
 
- getbooks: `${BASE_URL}/Book/getBooks`
+ getbooks: `${BASE_URL}/Book/getBooks`,
+
+ getbooksbytitlrauthor: `${BASE_URL}/Book/GetBookByTitleOrAuthor`
 
 }

@@ -10,4 +10,5 @@ export interface books {
  publishedYear: number
  genre: number
  imageUrl: string
+ totalCount: number
 }
